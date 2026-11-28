@@ -10,8 +10,8 @@ class GreetingDemoTest {
 
     @Test
     void testSayHello() {
-        String hello = "Hola";
-        String howAreYou = "¿Cómo estás?";
+        String hello = "Hola! ";
+        String howAreYou = " ¿Como estas?! ";
         GreetingDemo demo = new GreetingDemo();
         Flux<String> greetings = demo.sayHello();
         StepVerifier
